@@ -31,4 +31,3 @@ MovieListItem.propTypes = {
 };
 
 export default MovieListItem;
-

@@ -12,14 +12,20 @@ function Movies() {
   const searchQuery = searchParams.get("query");
 
   useEffect(() => {
+    setError("");
+
     if (!searchQuery) {
       setMovies([]);
       return;
     }
 
+    setMovies([]);
+
     searchMovies(searchQuery)
       .then(setMovies)
-      .catch(() => setError("Something went wrong. Please try again."));
+      .catch(() => {
+        setError("Something went wrong. Please try again.");
+      });
   }, [searchQuery]);
 
   const handleSubmit = (event) => {
@@ -31,7 +37,6 @@ function Movies() {
       return;
     }
 
-    setError("");
     setSearchParams({ query: trimmedQuery });
   };
 

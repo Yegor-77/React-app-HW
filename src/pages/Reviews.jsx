@@ -8,12 +8,17 @@ function Reviews() {
   const [error, setError] = useState("");
 
   useEffect(() => {
+    setError("");
+    setReviews([]);
+
     getMovieReviews(movieId)
       .then(setReviews)
       .catch(() => setError("Unable to load reviews."));
   }, [movieId]);
 
-  if (error) return <p>{error}</p>;
+  if (error) {
+    return <p>{error}</p>;
+  }
 
   return (
     <section className="reviews-section">
