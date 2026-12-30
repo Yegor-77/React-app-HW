@@ -1,34 +1,31 @@
-import { lazy, Suspense } from "react";
-import { Routes, Route, Navigate } from "react-router-dom";
-import Header from "./components/Header";
 
-const Home = lazy(() => import("./pages/Home"));
-const Movies = lazy(() => import("./pages/Movies"));
-const MovieDetails = lazy(() => import("./pages/MovieDetails"));
-const Cast = lazy(() => import("./pages/Cast"));
-const Reviews = lazy(() => import("./pages/Reviews"));
+import { useSelector } from 'react-redux';
+import ContactForm from './components/ContactForm/ContactForm';
+import ContactList from './components/ContactList/ContactList';
+import Filter from './components/Filter/Filter';
+import './App.css';
 
-function App() {
+const App = () => {
+  const contacts = useSelector(state => state.contacts.contacts);
+  const filter = useSelector(state => state.contacts.filter);
+
+  const visibleContacts = contacts.filter(contact =>
+    contact.name.toLowerCase().includes(filter.toLowerCase())
+  );
+
   return (
     <div className="app">
-      <Header />
+      <h1>Phonebook</h1>
 
-      <Suspense fallback={<p className="loading">Loading page...</p>}>
-        <Routes>
-          <Route path="/" element={<Home />} />
+      <h2>Add contact</h2>
+      <ContactForm />
 
-          <Route path="/movies" element={<Movies />} />
+      <h2>Contacts</h2>
+      <Filter />
 
-          <Route path="/movies/:movieId" element={<MovieDetails />}>
-            <Route path="cast" element={<Cast />} />
-            <Route path="reviews" element={<Reviews />} />
-          </Route>
-
-          <Route path="*" element={<Navigate to="/" replace />} />
-        </Routes>
-      </Suspense>
+      <ContactList contacts={visibleContacts} />
     </div>
   );
-}
+};
 
 export default App;

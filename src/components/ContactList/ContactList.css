@@ -1,0 +1,15 @@
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.empty-message {
+  text-align: center;
+  color: #777;
+}
