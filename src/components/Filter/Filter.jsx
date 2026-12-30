@@ -1,5 +1,4 @@
 
-import PropTypes from 'prop-types';
 import { useDispatch, useSelector } from 'react-redux';
 import { changeFilter } from '../../redux/contactsSlice';
 import './Filter.css';
@@ -22,7 +21,5 @@ const Filter = () => {
     </div>
   );
 };
-
-Filter.propTypes = {};
 
 export default Filter;
