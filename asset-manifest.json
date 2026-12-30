@@ -1,25 +1,13 @@
 {
   "files": {
-    "main.css": "/React-app-HW/static/css/main.2e26b26a.css",
-    "main.js": "/React-app-HW/static/js/main.24be0661.js",
-    "static/js/264.8d36ef89.chunk.js": "/React-app-HW/static/js/264.8d36ef89.chunk.js",
-    "static/js/174.68fa80c0.chunk.js": "/React-app-HW/static/js/174.68fa80c0.chunk.js",
-    "static/js/435.ae524fa9.chunk.js": "/React-app-HW/static/js/435.ae524fa9.chunk.js",
-    "static/js/752.1ab8cea6.chunk.js": "/React-app-HW/static/js/752.1ab8cea6.chunk.js",
-    "static/js/518.cecff5c1.chunk.js": "/React-app-HW/static/js/518.cecff5c1.chunk.js",
-    "static/js/494.4e8a4c84.chunk.js": "/React-app-HW/static/js/494.4e8a4c84.chunk.js",
+    "main.css": "/React-app-HW/static/css/main.6657a6a5.css",
+    "main.js": "/React-app-HW/static/js/main.e034a11a.js",
     "index.html": "/React-app-HW/index.html",
-    "main.2e26b26a.css.map": "/React-app-HW/static/css/main.2e26b26a.css.map",
-    "main.24be0661.js.map": "/React-app-HW/static/js/main.24be0661.js.map",
-    "264.8d36ef89.chunk.js.map": "/React-app-HW/static/js/264.8d36ef89.chunk.js.map",
-    "174.68fa80c0.chunk.js.map": "/React-app-HW/static/js/174.68fa80c0.chunk.js.map",
-    "435.ae524fa9.chunk.js.map": "/React-app-HW/static/js/435.ae524fa9.chunk.js.map",
-    "752.1ab8cea6.chunk.js.map": "/React-app-HW/static/js/752.1ab8cea6.chunk.js.map",
-    "518.cecff5c1.chunk.js.map": "/React-app-HW/static/js/518.cecff5c1.chunk.js.map",
-    "494.4e8a4c84.chunk.js.map": "/React-app-HW/static/js/494.4e8a4c84.chunk.js.map"
+    "main.6657a6a5.css.map": "/React-app-HW/static/css/main.6657a6a5.css.map",
+    "main.e034a11a.js.map": "/React-app-HW/static/js/main.e034a11a.js.map"
   },
   "entrypoints": [
-    "static/css/main.2e26b26a.css",
-    "static/js/main.24be0661.js"
+    "static/css/main.6657a6a5.css",
+    "static/js/main.e034a11a.js"
   ]
 }
